@@ -1,0 +1,4 @@
+{
+  "registry-mirrors": ["https://s7p0cq94.mirror.aliyuncs.com"],
+  "data-root":"/userdata/nvme/lhg/AutoDRRT/j6_board/middleware/ros/melodic/docker-data/"
+}

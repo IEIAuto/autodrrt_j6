@@ -1,0 +1,22 @@
+<launch>
+
+  <!-- 底盘里程计 / TF 参数 -->
+  <arg name="enable_odom_pub" default="true" description="Enable odom publisher"/>
+  <arg name="enable_tf_pub" default="false" description="Enable odom->base_link TF publisher"/>
+  <arg name="odom_frame_id" default="odom" description="Odometry frame id"/>
+  <arg name="base_frame_id" default="base_link" description="Base frame id"/>
+
+  <!-- debug开关 -->
+  <arg name="debug" default="false" description=""/>
+
+  <node pkg="interface" exec="interface_node" name="interface_node" output="screen">
+    <param name="chassis.enable_odom_pub" value="$(var enable_odom_pub)"/>
+    <param name="chassis.enable_tf_pub" value="$(var enable_tf_pub)"/>
+    <param name="chassis.odom_frame_id" value="$(var odom_frame_id)"/>
+    <param name="chassis.base_frame_id" value="$(var base_frame_id)"/>
+    <param name="chassis.debug" value="$(var debug)"/>
+    <param name="chassis.control_send_rate_hz" value="50.0"/>
+    <param name="chassis.cmd_vel_timeout_sec" value="0.5"/>
+    <param name="chassis.send_zero_when_timeout" value="true"/>
+  </node>
+</launch>

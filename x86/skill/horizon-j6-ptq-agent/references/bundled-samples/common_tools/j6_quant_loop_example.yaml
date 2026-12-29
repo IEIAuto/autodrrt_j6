@@ -1,0 +1,39 @@
+# Example config for j6_quant_loop.py.
+#
+# Copy this file to your model project directory and edit paths/commands.
+# The tool itself is task-agnostic. Evaluation is provided by eval.command.
+
+base_config: ./sweep_runs/n800/yolo11_cfg.yaml
+run_root: ./quant_loop_runs_demo
+model_prefix: yolo11_640x640_nv12
+
+compile:
+  skip: false
+  command: 'hb_compile --config "{config}"'
+
+sensitivity:
+  # If this is set, run skips baseline compile and ranks nodes from this file.
+  # Remove it to compile baseline_int8 first and use its generated node_info.
+  node_info: ./sweep_runs/n800/model_output/yolo11_640x640_nv12_node_info.csv
+  score: quantized_cosine
+  topk: [3, 5, 10]
+  qtype: int16
+  # Keep existing nodes in base_config.calibration_parameters.quant_config and
+  # append topK newly selected nodes. Set false to start each topK from pure INT8.
+  inherit_base_quant_config: true
+  exclude_int16: true
+  # Horizon node_info.csv may abbreviate very long node names. The tool will
+  # repair them with ONNX node names when possible and skip unresolved ones.
+  exclude_abbreviated: true
+  # Leave empty to include all op types seen in node_info.
+  include_ops: []
+  exclude_ops: []
+
+eval:
+  # Keep empty for compile-only sweep.
+  # You can use placeholders: {run_dir}, {quant_model}, {hbm_model},
+  # {config}, {quant_config}, {work_dir}, {model_prefix}, {node_info}.
+  command: ''
+  metric_json: '{run_dir}/eval.json'
+  metric_key: segm.map50_95
+  higher_is_better: true

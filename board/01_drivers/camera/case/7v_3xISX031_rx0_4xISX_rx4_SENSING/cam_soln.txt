@@ -1,0 +1,10 @@
+相机方案:
+pipeline_id       sensor_name     fps      CIM     ISP       PYM        resolving_power
+     6               isx031 	  30	   4	   null	     4	         1920 * 1536
+     7               isx031 	  30	   4	   null	     4	         1920 * 1536
+     8               isx031 	  30	   4	   null	     4	         1920 * 1536
+     9               isx031 	  30	   4	   null	     4	         1920 * 1536
+
+资源占用:
+Sum for cim_4: 73.7280%
+Sum for pym_4: 49.1520%

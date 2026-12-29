@@ -1,0 +1,56 @@
+#
+hb_config_generator工具
+hb_config_generator
+是用于支持您获取模型编译最简yaml配置文件、包含全部参数默认值的yaml配置文件的工具。其中：
+最简yaml配置文件中会包含您可以用于快速验证模型转换过程能否正常执行的最简参数配置。
+包含全部参数默认值的yaml配置文件中会包含模型编译时具有默认值的所有参数。
+#
+使用方法
+生成最简yaml配置文件：
+hb_config_generator
+--simple-yaml
+生成基于模型信息的最简yaml配置文件：
+hb_config_generator
+--simple-yaml
+--model
+model.onnx
+--march
+nash-e
+包含全部参数默认值的yaml配置文件：
+hb_config_generator
+--full-yaml
+生成基于模型信息的全部参数默认值yaml配置文件：
+hb_config_generator
+--full-yaml
+--model
+model.onnx
+--march
+nash-e
+#
+命令行参数
+参数名称
+参数说明
+-h, --help
+显示帮助信息。
+-s, --simple-yaml
+生成最简yaml配置文件，用于您快速验证模型转换能否正常进行。
+-f, --full-yaml
+生成包含全部参数默认值的yaml配置文件。
+-m, --model
+Caffe或ONNX模型文件。
+-p, --proto
+用于指定Caffe模型prototxt文件。
+--march
+BPU的微架构。使用J6E处理器需设置为
+nash-e
+，使用J6M处理器需设置为
+nash-m
+，使用J6P处理器需设置为
+nash-p
+。
+#
+输出内容说明
+hb_config_generator
+命令会根据您的配置生成对应的最简yaml配置文件或包含全部参数默认值的yaml配置文件。
+注意
+请注意，在使用包含完整参数默认值的yaml文件前需要将该文件内的默认值修改为您当前实际情况的对应值。

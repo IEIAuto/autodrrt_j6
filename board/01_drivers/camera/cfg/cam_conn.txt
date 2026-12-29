@@ -1,0 +1,7 @@
+请参考同级目录下的board_b24cf85.png接入相机
+
+例如:conn_3_2: ovx3c(100°) -> pipeline0
+代表域控的conn_3接口的2号口接入一个视场角为100°的ovx3c相机,对应的取图通过为pipeline0
+
+conn_2_3: ar0233(60°) -> pipeline4
+conn_2_4: ar0233(60°) -> pipeline5
