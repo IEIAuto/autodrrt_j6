@@ -12,7 +12,7 @@ Aligned with the AutoDRRT 4.0 5-layer architecture (`board/` on J6 Debian domain
 autodrrt_j6/
 ├── board/
 │   ├── 01_drivers/               # Layer 1: Camera (ISX031/AR0233 GMSL), CAN, GNSS/IMU (CGI610), LiDAR sync
-│   ├── 02_middleware/            # Layer 2: CyberRT core (Bazel) & ROS Melodic Docker/interface workspace
+│   ├── 02_middleware/            # Layer 2: J6 ROS Melodic Docker/interface workspace (Cyber RT lives in IEIAuto/autodrrt_middleware)
 │   ├── 03_system/                # Layer 3: Bootstrap init, env, resource monitor, network bench, PTP/PPS time sync
 │   ├── 04_accel/                 # Layer 4: Performance acceleration integration notes (autodrrt_comm & autodrrt_sched)
 │   └── 05_application/           # Layer 5: J6 BPU model runtime demos (YOLO11/YOLOv7) & Autoware helper scripts
@@ -36,4 +36,4 @@ Large binary archives, vendor SDKs, compiled libraries, and model weights are in
 
 ## Maintainer Team
 
-Owned by `@IEIAuto/j6-owners` (see `.github/CODEOWNERS`). All changes must be submitted via feature branches and Pull Requests.
+Owned by `@IEIAuto/maintainers` (see `.github/CODEOWNERS`). All changes must be submitted via feature branches and Pull Requests.
