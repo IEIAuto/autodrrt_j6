@@ -1,0 +1,7 @@
+<cyber>
+    <module>
+        <name>latency_bench_proto</name>
+        <dag_conf>/home/orin/cyber_deploy_env/conf/latency_bench/latency_bench_proto.dag</dag_conf>
+        <process_name>latency_bench_proto</process_name>
+    </module>
+</cyber>

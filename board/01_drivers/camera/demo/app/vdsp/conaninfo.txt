@@ -1,0 +1,39 @@
+[settings]
+    arch=armv8
+    build_type=Release
+    compiler=gcc
+    compiler.libcxx=libstdc++11
+    compiler.version=9.3
+    os=Linux
+
+[requires]
+
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=armv8
+    build_type=Release
+    compiler=gcc
+    compiler.libcxx=libstdc++11
+    compiler.version=9.3
+    os=Linux
+
+[full_requires]
+
+
+[full_options]
+    fPIC=True
+    shared=False
+
+[recipe_hash]
+    f5763068ff5e6277d9bef9bc7b34d042
+
+[env]
+    CC=/opt/aarch64/gcc9.3/bin/aarch64-linux-gnu-gcc
+    CHOST=aarch64-linux-gnu
+    CONAN_CMAKE_FIND_ROOT_PATH=/opt/aarch64/gcc9.3
+    CXX=/opt/aarch64/gcc9.3/bin/aarch64-linux-gnu-g++
+    STRIP=/opt/aarch64/gcc9.3/bin/aarch64-linux-gnu-strip

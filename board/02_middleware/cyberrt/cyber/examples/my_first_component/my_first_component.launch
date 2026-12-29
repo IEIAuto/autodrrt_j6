@@ -1,0 +1,7 @@
+<cyber>
+    <module>
+        <name>my_first_component</name>
+        <dag_conf>/home/orin/cyber_deploy_env/conf/my_first_component/my_first_component.dag</dag_conf>
+        <process_name>my_first_component</process_name>
+    </module>
+</cyber>

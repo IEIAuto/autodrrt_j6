@@ -1,0 +1,17 @@
+相机方案:
+pipeline_id       sensor_name     fps      CIM     ISP       PYM        resolving_power
+     0               ovx3c 	  10	   1	   1	     1	         1920 * 1280
+     1               ovx3c 	  10	   1	   1	     1	         1920 * 1280
+     2               ovx3c 	  10	   1	   1	     1	         1920 * 1280
+     3               ovx3c 	  10	   1	   1	     1	         1920 * 1280
+     4               ovx3c 	  10	   0	   1	     1	         1920 * 1280
+     5               ovx8b 	  30	   0	   0	     0	         3840 * 2160
+     10               ovx8b 	  10	   0	   1	     1	         3840 * 2160
+
+资源占用:
+Sum for cim_0: 44.5440%
+Sum for cim_1: 20.4800%
+Sum for isp_0: 27.0469%
+Sum for isp_1: 22.3721%
+Sum for pym_0: 25.9200%
+Sum for pym_1: 21.4400%

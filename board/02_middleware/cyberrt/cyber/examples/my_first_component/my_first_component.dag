@@ -1,0 +1,10 @@
+module_config {
+    module_library : "/home/orin/cyber_deploy_env/lib/libmy_first_component.so"
+    timer_components {
+        class_name : "MyFirstComponent"
+        config {
+            name : "my_first_component"
+            interval : 20
+        }
+    }
+}
