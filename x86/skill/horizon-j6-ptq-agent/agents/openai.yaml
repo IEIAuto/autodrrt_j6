@@ -1,4 +1,0 @@
-interface:
-  display_name: "Horizon J6 PTQ Agent"
-  short_description: "Automate J6 OpenExplorer PTQ tuning"
-  default_prompt: "Use $horizon-j6-ptq-agent to quantize and tune this ONNX model for J6 OpenExplorer PTQ."

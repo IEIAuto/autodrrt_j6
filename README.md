@@ -17,8 +17,7 @@ autodrrt_j6/
 │   ├── 04_accel/                 # Layer 4: Performance acceleration integration notes (autodrrt_comm & autodrrt_sched)
 │   └── 05_application/           # Layer 5: J6 BPU model runtime demos (YOLO11/YOLOv7) & Autoware helper scripts
 └── x86/
-    ├── cross_compile/            # Horizon J6 OpenExplorer cross-compilation environment script & setup guide
-    └── skill/                    # Agent skills for J6 BPU quantization (horizon-j6-ptq-agent) & UCP migration (horizon-j6-ucp-agent)
+    └── README.md                 # J6 X86 SDK, cross-compile, quantization & CUDA migration toolchain overview
 ```
 
 ---
@@ -27,7 +26,7 @@ autodrrt_j6/
 
 Large binary archives, vendor SDKs, compiled libraries, and model weights are intentionally excluded from Git:
 
-- **Horizon OpenExplorer SDK & Docker image** (`v3.0.31`): See [`x86/cross_compile/README.md`](x86/cross_compile/README.md).
+- **J6 X86 SDK & Toolchain** (algorithm APIs, cross-compilation, quantization, CUDA migration): See [`x86/README.md`](x86/README.md) to contact us for full access.
 - **BPU runtime libraries & `.hbm` model weights** (`yolo11_j6_runtime`, `yolov7_j6_runtime`): Obtain from the J6 BSP / OpenExplorer release and place `lib/`, `dsp/`, and `model/*.hbm` into the respective sample directories before running `run_yolo11.sh` / `run_yolov7.sh`.
 - **RoboSense LiDAR SDK (`rslidar_msg`, `rslidar_sdk`)**: Managed via the meta-repository [`AutoDRRT/repos/third_party.repos`](https://github.com/IEIAuto/AutoDRRT/blob/main/repos/third_party.repos).
 - **Vendor CAN / Camera shared libraries** (`libhbipcfhal.so`, `libalog.so`, OpenCV): Provided by the J6 Debian BSP / OpenExplorer sysroot.
