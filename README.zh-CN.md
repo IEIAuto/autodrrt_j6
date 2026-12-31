@@ -1,5 +1,7 @@
 # AutoDRRT J6 平台支持（`autodrrt_j6`）
 
+本仓库为 [AutoDRRT](https://github.com/IEIAuto/AutoDRRT) 的子仓库。
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 面向 **AutoDRRT 4.0** 的地平线征程 6（J6E / J6M）平台适配仓库，包含板端五层软件栈（传感器驱动、中间件工具、系统服务、性能加速对接、BPU 模型运行时示例）以及 X86 开发与迁移工具链说明。
@@ -53,9 +55,3 @@ autodrrt_j6/
 - **BPU 运行时库与 `.hbm` 模型权重**：从地平线 J6 BSP / OpenExplorer 发布包获取。
 - **速腾激光雷达 SDK（`rslidar_msg`、`rslidar_sdk`）**：由主仓 [`AutoDRRT/repos/third_party.repos`](https://github.com/IEIAuto/AutoDRRT/blob/main/repos/third_party.repos) 管理。
 - **板端 CAN / 相机动态库**（`libhbipcfhal.so`、`libalog.so`、OpenCV）：由 J6 Debian BSP / OpenExplorer sysroot 提供。
-
----
-
-## 维护团队
-
-由 `@IEIAuto/maintainers` 维护（见 [`.github/CODEOWNERS`](.github/CODEOWNERS)）。所有变更请通过功能分支与 Pull Request 提交。

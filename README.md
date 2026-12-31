@@ -1,5 +1,7 @@
 # AutoDRRT J6 Platform (`autodrrt_j6`)
 
+This repository is a sub-repository of [AutoDRRT](https://github.com/IEIAuto/AutoDRRT).
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 Horizon Journey 6 (J6E / J6M) platform adaptation, sensor drivers, middleware tooling, system services, BPU runtime samples, and X86 toolchain overview for **AutoDRRT 4.0**.
@@ -53,9 +55,3 @@ Large binary archives, vendor SDKs, compiled libraries, and model weights are in
 - **BPU runtime libraries & `.hbm` model weights** (`yolo11_j6_runtime`, `yolov7_j6_runtime`): Obtain from the J6 BSP / OpenExplorer release.
 - **RoboSense LiDAR SDK (`rslidar_msg`, `rslidar_sdk`)**: Managed via [`AutoDRRT/repos/third_party.repos`](https://github.com/IEIAuto/AutoDRRT/blob/main/repos/third_party.repos).
 - **Vendor CAN / Camera shared libraries** (`libhbipcfhal.so`, `libalog.so`, OpenCV): Provided by the J6 Debian BSP / OpenExplorer sysroot.
-
----
-
-## Maintainer Team
-
-Owned by `@IEIAuto/maintainers` (see [`.github/CODEOWNERS`](.github/CODEOWNERS)). All changes must be submitted via feature branches and Pull Requests.
